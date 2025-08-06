@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GeeKart Online Shop</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fefefe;
+      color: #333;
+    }
+
+    header {
+      background-color: #ff4081;
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #e91e63;
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .grid {
+      display: grid;
+      gap: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .card img {
+      width: 100%;
+      max-height: 200px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+
+    .card h3 {
+      margin-top: 10px;
+      color: #e91e63;
+    }
+
+    footer {
+      background-color: #e91e63;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    a.button {
+      display: inline-block;
+      background-color: #e91e63;
+      color: white;
+      padding: 8px 16px;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>GeeKart Online Shop</h1>
+  <p>Your One-Stop Shop for Fashion, Beauty & More!</p>
+</header>
+
+<nav>
+  <a href="#shop">Shop</a>
+  <a href="#brand">Davis & G</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="container" id="shop">
+  <h2>🛍️ Shop by Category</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200.png?text=Beauty+Products" alt="Beauty">
+      <h3>Beauty</h3>
+      <p>Soaps, creams, toners, and natural skincare kits.</p>
+      <a href="#" class="button">Shop Beauty</a>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200.png?text=Fashion" alt="Fashion">
+      <h3>Fashion</h3>
+      <p>Trendy Korean dresses, tops, and loungewear.</p>
+      <a href="#" class="button">Shop Fashion</a>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200.png?text=Snacks" alt="Snacks">
+      <h3>Food & Snacks</h3>
+      <p>Filipino goodies, healthy drinks, and gift boxes.</p>
+      <a href="#" class="button">Shop Food</a>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200.png?text=Bundles" alt="Bundles">
+      <h3>Bundles & Promos</h3>
+      <p>Save more with exclusive kits and bundles.</p>
+      <a href="#" class="button">View Bundles</a>
+    </div>
+  </div>
+</section>
+
+<section class="container" id="brand">
+  <h2>🌿 Featured Brand: Davis & G Blackseed</h2>
+  <div class="card">
+    <img src="https://via.placeholder.com/600x250.png?text=Davis+%26+G+Blackseed" alt="Davis and G">
+    <p><strong>Davis & G</strong> harnesses the power of <em>Nigella Sativa (Blackseed)</em> to create effective skincare solutions.  
+    Our products are natural, FDA-registered, and perfect for everyday use.</p>
+    <ul>
+      <li>✅ Blackseed Charcoal Soap – Anti-Aging & Acne</li>
+      <li>✅ Blackseed Glycerin Soap – Hydrating & Gentle</li>
+      <li>✅ Shampoo & Lotion – Nourishing Formulas</li>
+    </ul>
+    <a href="#" class="button">Explore Davis & G</a>
+  </div>
+</section>
+
+<section class="container" id="reviews">
+  <h2>💬 Customer Reviews</h2>
+  <div class="card">
+    <p><strong>Anna R.</strong> – "Super sulit ng bundle! Ganda ng packaging and legit ang products."</p>
+    <p><strong>Joyce L.</strong> – "Yung soap ng Davis & G ang bango and gentle sa skin. 5 stars!"</p>
+    <p><strong>Mike D.</strong> – "Fast delivery. All items complete and well-packed. Highly recommended seller."</p>
+  </div>
+</section>
+
+<section class="container" id="contact">
+  <h2>📞 Contact Us</h2>
+  <p>Email: <a href="mailto:geekartshop@gmail.com">geekartshop@gmail.com</a></p>
+  <p>Facebook: <a href="https://facebook.com/geekartshop" target="_blank">fb.com/geekartshop</a></p>
+  <p>TikTok: <a href="https://tiktok.com/@geekartshop" target="_blank">@geekartshop</a></p>
+</section>
+
+<footer>
+  <p>&copy; 2025 GeeKart Online Shop. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
